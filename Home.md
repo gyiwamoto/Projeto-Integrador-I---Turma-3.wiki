@@ -1,6 +1,6 @@
 # Fluxo de Git – Projeto Sistema de Consultório
 
-Este documento define o fluxo de versionamento utilizado no projeto para facilitar a colaboração entre os 7 membros da equipe.
+Este documento define o fluxo de versionamento utilizado no projeto para facilitar a colaboração entre os membros da equipe.
 
 ## Estrutura de Branches
 
